@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>life point healthcare facility</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form>
+    <div style="text-align:center;">
+      <img src="logo.webp" alt="Hospital Logo" width="100">
+    </div>
+    <h2>Life Point Healthcare Facility - Patient Registration Form</h2>
+
+    <label for="fullname">Patient Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+
+    <label>Medical Conditions:</label>
+    <input type="checkbox" name="condition" value="Diabetes"> Diabetes
+    <input type="checkbox" name="condition" value="Hypertension"> Hypertension
+    <input type="checkbox" name="condition" value="Asthma"> Asthma
+    <input type="checkbox" name="condition" value="None"> None
+
+    <label for="department">Department:</label>
+    <select id="department" name="department">
+      <option value="General Medicine">General Medicine</option>
+      <option value="Pediatrics">Pediatrics</option>
+      <option value="Dentistry">Dentistry</option>
+      <option value="Laboratory">Laboratory</option>
+    </select>
+
+    <label for="comments">Comments:</label>
+    <textarea id="comments" name="comments" rows="4"></textarea>
+
+    <div class="buttons">
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </div>
+  </form>
+</body>
+</html>
